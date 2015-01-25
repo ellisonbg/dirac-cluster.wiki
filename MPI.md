@@ -19,7 +19,7 @@ export LD_LIBRARY_PATH=/nfsopt/openmpi-1.8/lib:$LD_LIBRARY_PATH
 
 ### Using a `--prefix`
 
-Or the user can add --prefix /nfsopt/openmpi-1.8 to their mpiexec runs:
+Or the user can add a `--prefix` to the mpiexec command:
 
     mpiexec --prefix /nfsopt/openmpi-1.8 -np 80 ./a.out
 
@@ -36,12 +36,11 @@ Then you can use one of the MPI compilers (mpicc, mpif90, etc.) to build your pr
 We have a total of 4*12+2*16=80 cores with 4 GB RAM per core and have setup a default hostfile. If you want to change the order you can specify your own hostfile.  Here is our default one:
 
 ```
-192.168.193.1 slots=12 max-slots=12
-192.168.193.3 slots=12 max-slots=12
-192.168.193.5 slots=12 max-slots=12
-192.168.193.7 slots=12 max-slots=12
-192.168.193.9 slots=16 max-slots=12
-192.168.193.11 slots=16 max-slots=12
+192.168.193.11 slots=12 max-slots=12 # dirac1
+192.168.193.3 slots=12 max-slots=12 # dirac2
+192.168.193.5 slots=12 max-slots=12 # dirac3
+192.168.193.7 slots=12 max-slots=12 # dirac4
+192.168.193.9 slots=12 max-slots=12 # dirac5
 ```
 
 To run a job with a custom hostfile do the following:
