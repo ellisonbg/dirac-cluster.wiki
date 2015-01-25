@@ -15,4 +15,20 @@ The cluster authentication is integrated with Cal Poly’s central authenticatio
 
 If you need a student to have access to the cluster, please let me know and I will add them.
 
+# Logging Into the Hosts
+
+To ssh from your laptop/desktop to one of the systems:
+
+    ssh username@dirac1.calpoly.edu
+
+To ssh with X11 forwarding enabled:
+
+    ssh -Y username@dirac1.calpoly.edu
+
+To ssh between hosts in the cluster you can simple give the hostname:
+
+    ssh dirac2
+
+You can also add the -Y flag when going between hosts and the X11 windows will be forwarded.
+
 
