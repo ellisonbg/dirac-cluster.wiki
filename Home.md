@@ -1,10 +1,14 @@
-The Dirac cluster has 5 hosts each with 12-16 cores each and 4 GB of RAM per core.  Currently there is no batch system setup, so you can simply log into any of these hosts and run programs.
+The Dirac cluster has 5 hosts each with 12-16 cores each and 4 GB of RAM per core.  Currently there is no batch system setup, so you can simply log into any of these hosts and run programs. Here is the list of hosts.
 
 * `dirac1.calpoly.edu`
 * `dirac2.calpoly.edu`
 * `dirac3.calpoly.edu`
 * `dirac4.calpoly.edu`
 * `dirac5.calpoly.edu`
+
+All of these hosts should be reachable from on campus and `dirac1.calpoly.edu` should be reachable from off campus. However, the best way to reach all of the hosts from off campus is to setup the Cal Poly VPN, which will make you computer appear like it is on campus:
+
+http://www.netadmin.calpoly.edu/content/services/vpn
 
 We have a 6th host (`dirac0.calpoly.edu`) that provides storage for the cluster, but you shouldn't use that for running code.
 
