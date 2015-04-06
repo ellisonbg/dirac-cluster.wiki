@@ -30,4 +30,4 @@ To ssh between hosts in the cluster you can simple give the hostname:
 
 You can also add the -Y flag when going between hosts and the X11 windows will be forwarded.
 
-
+Once you have logged into the cluster a single time using SSH, you can also log in using your web browser at https://dirac1.calpoly.edu.
