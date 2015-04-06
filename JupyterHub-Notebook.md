@@ -16,5 +16,5 @@ To log into JupyterHub:
 
         ssh youusername@dirac1.calpoly.edu
 
-2. Then point your browser at http://dirac1.calpoly.edu and enter your Cal Poly username and password.
+2. Then point your browser at https://dirac1.calpoly.edu and enter your Cal Poly username and password.
 
