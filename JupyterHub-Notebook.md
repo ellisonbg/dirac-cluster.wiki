@@ -12,7 +12,7 @@ Starting with version 3.0, Jupyter has an in-browser text editor and terminal.
 
 To log into JupyterHub:
 
-1. First log into the cluster using SSH. This is needed to properly create your home directory.
+1. First log into the cluster using SSH. This is needed to properly create your home directory. **You only need to do this the first time you log into JupyterHub on the cluster.**
 
         ssh youusername@dirac1.calpoly.edu
 
