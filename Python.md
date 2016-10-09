@@ -1,12 +1,10 @@
-Python 2 and Python 3 are installed system wide using standard Ubuntu packages and `pip`. One thing to be aware of is how things are named:
+There are multiple Python's installed on the hosts:
 
-* `python2` and `python` will run Python 2
-* `python3` will run Python 3
+* `Python 3` (Conda)
+* `Python 3` (Ubuntu)
+* `Python 2` (Ubuntu)
 
-But the command-line IPython is different:
-
-* `ipython2` will run IPython under Python 2
-* `ipython3` and `ipython` will run IPython under Python 3
+The Conda version is the default (first in your `PATH`) and is the only one available in the Jupyter Notebook. However, for command line usage, the others are available.
 
 The most common Python packages for scientific computing and data science are installed:
 
