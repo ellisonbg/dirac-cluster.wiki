@@ -1,6 +1,6 @@
-Matlab R2013b is installed in `/nfsopt/matlab/R2013b`. To run Matlab, you will need to add the following directory to your `.bashrc` file:
+Matlab R2017A is installed in `/nfsopt/matlab/R2017A`. To run Matlab, you will need to add the following directory to your `.bashrc` file:
 
-    export PATH=/nfsopt/matlab/R2013b/bin:$PATH
+    PATH=/nfsopt/matlab/R2017A/bin:$PATH
 
 To run the standard Matlab user interface, type
 
